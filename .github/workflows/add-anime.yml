@@ -1,0 +1,91 @@
+name: Add Anime to Catalog
+
+on:
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  add-anime:
+    if: contains(github.event.issue.labels.*.name, 'add-anime')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Parse issue, download poster, update catalog.json
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          from pathlib import Path
+
+          body = os.environ["ISSUE_BODY"]
+
+          def field(label):
+              m = re.search(rf"### {re.escape(label)}\s*\n+(.+?)(?=\n### |\Z)", body, re.S)
+              return m.group(1).strip() if m else ""
+
+          anime_id = re.sub(r"[^a-z0-9_]", "_", field("ID (lowercase, underscore)").lower())
+          title = field("Title")
+          badge = field("Badge")
+          rating = field("Rating")
+          year = field("Year")
+          episodes = field("Episodes")
+          code_url = field("Code URL (Blogger)")
+          bot_url = field("Bot URL (Telegram)")
+          poster_block = field("Poster Image (photo drag/attach karein)")
+
+          url_match = re.search(r"https?://\S+", poster_block)
+          if not url_match:
+              raise SystemExit("Poster image URL issue body mein nahi mila.")
+          img_url = url_match.group(0).rstrip(")")
+
+          ext = ".png" if ".png" in img_url.lower() else ".webp" if ".webp" in img_url.lower() else ".jpg"
+          posters_dir = Path("posters")
+          posters_dir.mkdir(exist_ok=True)
+          poster_rel = f"posters/{anime_id}{ext}"
+
+          req = urllib.request.Request(img_url, headers={"User-Agent": "Mozilla/5.0"})
+          with urllib.request.urlopen(req, timeout=30) as resp:
+              Path(poster_rel).write_bytes(resp.read())
+
+          catalog_path = Path("catalog.json")
+          data = json.loads(catalog_path.read_text(encoding="utf-8"))
+          items = data.setdefault("anime", [])
+
+          raw_poster_url = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/main/{poster_rel}"
+          new_entry = {
+              "id": anime_id,
+              "title": title,
+              "badge": badge,
+              "rating": rating,
+              "year": year,
+              "episodes": episodes,
+              "poster": raw_poster_url,
+              "code_url": code_url,
+              "bot_url": bot_url,
+          }
+
+          replaced = False
+          for i, item in enumerate(items):
+              if item.get("id") == anime_id:
+                  items[i] = new_entry
+                  replaced = True
+                  break
+          if not replaced:
+              items.append(new_entry)
+
+          catalog_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+          PY
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posters catalog.json
+          git diff --cached --quiet || (git commit -m "Add anime from issue #${{ github.event.issue.number }}" && git push)
