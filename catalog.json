@@ -9,12 +9,24 @@
       "id": "naruto_shippuden",
       "title": "Naruto Shippuden",
       "badge": "Hindi",
-      "rating": "8.9",
+      "rating": "8.8",
       "year": "2026",
       "episodes": "500 EP",
       "poster": "https://upload.wikimedia.org/wikipedia/en/9/94/Naruto_Shippuden_logo.jpg",
-      "code_url": "https://freedomanime263.blogspot.com",
+      "code_url": "https://freedomanime263.blogspot.com/",
       "bot_url": "https://t.me/FreedomAnimeBot?start=naruto_shippuden"
+    },
+    {
+      "id": "black_clover_s2",
+      "title": "Black Clover S2",
+      "badge": "Hindi",
+      "rating": "8.3",
+      "year": "2026",
+      "episodes": "TBD",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/black_clover_s2.jpg",
+      "code_url": "https://freedomanime263.blogspot.com/2026/12/black-clover-s2-update.html",
+      "bot_url": "https://telegram.me/FreedomAnimeAccess_bot?start=black_clover_s2"
     }
   ]
 }
+
