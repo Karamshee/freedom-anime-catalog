@@ -1,0 +1,67 @@
+name: Add Anime
+description: Form se naya anime aur poster add karein
+title: "Add Anime: "
+labels: ["add-anime"]
+body:
+  - type: input
+    id: id
+    attributes:
+      label: ID (lowercase, underscore)
+      placeholder: black_clover_s2
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: Black Clover S2
+    validations:
+      required: true
+  - type: input
+    id: badge
+    attributes:
+      label: Badge
+      placeholder: Hindi
+    validations:
+      required: true
+  - type: input
+    id: rating
+    attributes:
+      label: Rating
+      placeholder: "8.3"
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Year
+      placeholder: "2026"
+    validations:
+      required: true
+  - type: input
+    id: episodes
+    attributes:
+      label: Episodes
+      placeholder: TBD
+    validations:
+      required: true
+  - type: input
+    id: code_url
+    attributes:
+      label: Code URL (Blogger)
+      placeholder: https://freedomanime263.blogspot.com/...
+    validations:
+      required: true
+  - type: input
+    id: bot_url
+    attributes:
+      label: Bot URL (Telegram)
+      placeholder: https://telegram.me/FreedomAnimeAccess_bot?start=...
+    validations:
+      required: true
+  - type: textarea
+    id: poster
+    attributes:
+      label: Poster Image (photo drag/attach karein)
+    validations:
+      required: true
