@@ -1,1 +1,354 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freedom Anime</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="posters/logo.png" />
+  <link rel="apple-touch-icon" href="posters/logo.png" />
+  <meta name="theme-color" content="#0b0b0e" />
+  <style>
+    :root {
+      --bg: #0b0b0e;
+      --surface: #15151a;
+      --surface-2: #1f1f27;
+      --text: #f5f5f7;
+      --muted: #a1a1aa;
+      --accent: #f59e0b;
+      --border: #27272f;
+      --warn-bg: #2a1705;
+      --warn-border: #f59e0b;
+      --nav-h: 62px;
+      --ad-h: 56px;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: calc(var(--nav-h) + var(--ad-h) + 18px);
+    }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 12px 14px;
+      background: rgba(11, 11, 14, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .brand-wrap { display: flex; align-items: center; gap: 10px; }
+    .brand-logo { width: 32px; height: 32px; border-radius: 9px; object-fit: cover; background: var(--surface-2); }
+    .brand { font-size: 18px; font-weight: 800; letter-spacing: 0.2px; }
+    .refresh-btn {
+      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+      border-radius: 999px; padding: 7px 12px; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 12px 14px; }
+    .notice-banner {
+      display: none; align-items: center; gap: 10px;
+      padding: 10px 12px; margin-bottom: 12px; border-radius: 12px;
+      background: var(--warn-bg); border: 1px solid var(--warn-border);
+    }
+    .notice-badge {
+      flex-shrink: 0; background: var(--accent); color: #111;
+      font-size: 11px; font-weight: 900; padding: 4px 8px; border-radius: 999px;
+    }
+    .notice-text { font-size: 13px; font-weight: 700; line-height: 1.35; color: #fef3c7; }
+    .search-box {
+      width: 100%; padding: 11px 14px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      font-size: 14px; margin-bottom: 14px; outline: none;
+    }
+    .search-box:focus { border-color: var(--accent); }
+    .resume-card {
+      display: none; align-items: center; gap: 12px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 10px; margin-bottom: 16px; text-decoration: none; color: inherit;
+    }
+    .resume-card img { width: 52px; height: 70px; border-radius: 10px; object-fit: cover; flex-shrink: 0; }
+    .resume-label { font-size: 11px; font-weight: 800; color: var(--accent); text-transform: uppercase; }
+    .resume-title { font-size: 15px; font-weight: 800; margin-top: 2px; }
+    .section-block { margin-bottom: 20px; }
+    .section-head {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 10px; padding-left: 10px; border-left: 3px solid var(--accent);
+    }
+    .section-title { margin: 0; font-size: 16px; font-weight: 800; }
+    .view-all {
+      background: none; border: none; color: var(--accent);
+      font-size: 12px; font-weight: 700; cursor: pointer; padding: 4px 6px;
+    }
+    .row-scroll {
+      display: flex; gap: 12px; overflow-x: auto; padding-bottom: 6px;
+      scrollbar-width: none;
+    }
+    .row-scroll::-webkit-scrollbar { display: none; }
+    .grid-all {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+    }
+    @media (min-width: 700px) {
+      .grid-all { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    .card {
+      flex: 0 0 152px; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; overflow: hidden; display: flex; flex-direction: column;
+    }
+    .grid-all .card { flex: initial; }
+    .poster-wrap { position: relative; aspect-ratio: 3 / 4; background: var(--surface-2); }
+    .poster-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .badge {
+      position: absolute; top: 8px; left: 8px;
+      background: rgba(0, 0, 0, 0.8); color: #fff;
+      font-size: 10px; font-weight: 800; padding: 3px 7px; border-radius: 7px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .save-btn {
+      position: absolute; top: 8px; right: 8px;
+      width: 28px; height: 28px; border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(11, 11, 14, 0.78); color: #fff;
+      font-size: 13px; cursor: pointer;
+    }
+    .save-btn.active { background: var(--accent); color: #111; border-color: var(--accent); }
+    .card-body { padding: 10px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .title { font-size: 13px; font-weight: 700; line-height: 1.3; margin: 0; }
+    .meta { font-size: 11px; color: var(--muted); }
+    .cta-btn {
+      margin-top: auto; text-align: center; text-decoration: none;
+      background: var(--accent); color: #111; font-weight: 800; font-size: 12px;
+      padding: 8px 10px; border-radius: 10px;
+    }
+    .empty { text-align: center; color: var(--muted); padding: 32px 14px; font-size: 14px; }
+    .bottom-nav {
+      position: fixed; left: 0; right: 0; bottom: var(--ad-h); z-index: 25;
+      height: var(--nav-h); display: grid; grid-template-columns: repeat(4, 1fr);
+      background: rgba(15, 15, 20, 0.97); border-top: 1px solid var(--border);
+    }
+    .nav-btn {
+      background: none; border: none; color: var(--muted);
+      font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .nav-btn.active { color: var(--accent); }
+    .ad-slot {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+      height: var(--ad-h); background: #121216; border-top: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center; overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <img class="brand-logo" src="posters/logo.png" alt="Logo" onerror="this.style.display='none'" />
+      <div class="brand">Freedom Anime</div>
+    </div>
+    <button class="refresh-btn" id="refreshBtn" type="button">Refresh</button>
+  </header>
+
+  <main class="container">
+    <div class="notice-banner" id="noticeBanner" role="alert">
+      <span class="notice-badge" id="noticeBadge">VPN ON</span>
+      <span class="notice-text" id="noticeText"></span>
+    </div>
+
+    <input class="search-box" id="searchInput" type="search" placeholder="Search anime, badge, year..." autocomplete="off" />
+
+    <a class="resume-card" id="resumeCard" href="#" target="_blank" rel="noopener noreferrer">
+      <img id="resumePoster" src="" alt="Resume" />
+      <div>
+        <div class="resume-label">Resume</div>
+        <div class="resume-title" id="resumeTitle"></div>
+      </div>
+    </a>
+
+    <div id="contentArea"></div>
+    <div class="empty" id="emptyState" style="display:none;">Catalog load ho raha hai...</div>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Primary">
+    <button class="nav-btn active" data-tab="home" type="button">Home</button>
+    <button class="nav-btn" data-tab="series" type="button">Series</button>
+    <button class="nav-btn" data-tab="movie" type="button">Movies</button>
+    <button class="nav-btn" data-tab="saved" type="button">Saved</button>
+  </nav>
+
+  <!-- Live ad script yahan daalein (approval ke waqt blank rakhen) -->
+  <div class="ad-slot" id="bannerAdSlot"></div>
+
+  <script>
+    const CATALOG_URL = "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/catalog.json";
+    const FALLBACK_POSTER = "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/black_clover_s2.png";
+    const RESUME_KEY = "fa_resume_v1";
+    const SAVED_KEY = "fa_saved_v1";
+
+    const SECTION_LABELS = {
+      new_release: "New Episode Release",
+      popular: "Popular Anime",
+      movies: "Most Favorite Movies"
+    };
+
+    let allAnime = [];
+    let defaultResume = null;
+    let currentTab = "home";
+    let expandedSection = null;
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+    function escapeAttr(str) {
+      return escapeHtml(str).replace(/'/g, "&#39;");
+    }
+    function getSavedIds() {
+      try { return JSON.parse(localStorage.getItem(SAVED_KEY) || "[]"); } catch { return []; }
+    }
+    function toggleSaved(id) {
+      const ids = new Set(getSavedIds());
+      if (ids.has(id)) ids.delete(id); else ids.add(id);
+      localStorage.setItem(SAVED_KEY, JSON.stringify([...ids]));
+      renderView();
+    }
+    function saveResume(item) {
+      if (!item || !item.telegram_url) return;
+      localStorage.setItem(RESUME_KEY, JSON.stringify({
+        id: item.id, title: item.title, poster: item.poster || FALLBACK_POSTER, telegram_url: item.telegram_url
+      }));
+    }
+    function renderNotice(notice) {
+      const banner = document.getElementById("noticeBanner");
+      if (!notice || !notice.title) { banner.style.display = "none"; return; }
+      document.getElementById("noticeBadge").textContent = notice.badge || "NOTICE";
+      document.getElementById("noticeText").textContent = notice.title;
+      banner.style.display = "flex";
+    }
+    function renderResume() {
+      const card = document.getElementById("resumeCard");
+      let saved = null;
+      try { saved = JSON.parse(localStorage.getItem(RESUME_KEY) || "null"); } catch {}
+      const r = saved || defaultResume;
+      if (!r || !r.title || !r.telegram_url) { card.style.display = "none"; return; }
+      card.href = r.telegram_url;
+      document.getElementById("resumeTitle").textContent = r.title;
+      document.getElementById("resumePoster").src = r.poster || FALLBACK_POSTER;
+      card.style.display = "flex";
+    }
+    function cardHtml(item, savedSet) {
+      const rating = item.rating ? `★ ${item.rating}` : "";
+      const meta = [rating, item.year, item.episodes].filter(Boolean).join(" • ");
+      const poster = item.poster || FALLBACK_POSTER;
+      const isSaved = savedSet.has(item.id);
+      return `
+        <article class="card">
+          <div class="poster-wrap">
+            ${item.badge ? `<span class="badge">${escapeHtml(item.badge)}</span>` : ""}
+            <button class="save-btn ${isSaved ? "active" : ""}" type="button" data-save="${escapeAttr(item.id)}" aria-label="Save">♥</button>
+            <img src="${escapeAttr(poster)}" alt="${escapeAttr(item.title)}" loading="lazy" onerror="this.onerror=null;this.src='${escapeAttr(FALLBACK_POSTER)}';" />
+          </div>
+          <div class="card-body">
+            <h2 class="title">${escapeHtml(item.title || "Untitled")}</h2>
+            <div class="meta">${escapeHtml(meta)}</div>
+            <a class="cta-btn" href="${escapeAttr(item.telegram_url || "#")}" target="_blank" rel="noopener noreferrer" data-open="${escapeAttr(item.id || "")}">${escapeHtml(item.button_text || "Open Channel")}</a>
+          </div>
+        </article>`;
+    }
+    function renderView() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const area = document.getElementById("contentArea");
+      const empty = document.getElementById("emptyState");
+      const savedSet = new Set(getSavedIds());
+      renderResume();
+
+      let list = allAnime.filter((item) => {
+        if (currentTab === "series" && item.type !== "series") return false;
+        if (currentTab === "movie" && item.type !== "movie") return false;
+        if (currentTab === "saved" && !savedSet.has(item.id)) return false;
+        if (!q) return true;
+        const hay = `${item.title || ""} ${item.badge || ""} ${item.year || ""} ${item.section || ""}`.toLowerCase();
+        return hay.includes(q);
+      });
+
+      if (!list.length) {
+        area.innerHTML = "";
+        empty.style.display = "block";
+        empty.textContent = currentTab === "saved" ? "Koi saved anime nahi hai." : "Koi anime nahi mila.";
+        return;
+      }
+      empty.style.display = "none";
+
+      if (q || currentTab !== "home" || expandedSection) {
+        const heading = expandedSection ? (SECTION_LABELS[expandedSection] || expandedSection) : currentTab.toUpperCase();
+        const items = expandedSection ? list.filter((i) => (i.section || "new_release") === expandedSection) : list;
+        area.innerHTML = `
+          <section class="section-block">
+            <div class="section-head">
+              <h3 class="section-title">${escapeHtml(heading)}</h3>
+              ${expandedSection ? `<button class="view-all" id="backHomeBtn" type="button">Back</button>` : ""}
+            </div>
+            <div class="grid-all">${items.map((i) => cardHtml(i, savedSet)).join("")}</div>
+          </section>`;
+        document.getElementById("backHomeBtn")?.addEventListener("click", () => { expandedSection = null; renderView(); });
+        return;
+      }
+
+      const order = ["new_release", "popular", "movies"];
+      const extraKeys = [...new Set(list.map((i) => i.section || "new_release").filter((k) => !order.includes(k)))];
+      const sections = [...order, ...extraKeys]
+        .map((key) => ({ key, items: list.filter((i) => (i.section || "new_release") === key) }))
+        .filter((s) => s.items.length > 0);
+
+      area.innerHTML = sections.map((s) => `
+        <section class="section-block">
+          <div class="section-head">
+            <h3 class="section-title">${escapeHtml(SECTION_LABELS[s.key] || s.key)}</h3>
+            <button class="view-all" type="button" data-expand="${escapeAttr(s.key)}">View All →</button>
+          </div>
+          <div class="row-scroll">${s.items.map((i) => cardHtml(i, savedSet)).join("")}</div>
+        </section>`).join("");
+    }
+    async function loadCatalog(forceBust = false) {
+      const empty = document.getElementById("emptyState");
+      empty.style.display = "block";
+      empty.textContent = "Catalog load ho raha hai...";
+      try {
+        const v = forceBust ? Date.now() : Math.floor(Date.now() / 60000);
+        const res = await fetch(`${CATALOG_URL}?v=${v}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("Network error");
+        const data = await res.json();
+        renderNotice(data.notice);
+        defaultResume = data.resume || null;
+        allAnime = Array.isArray(data.anime) ? data.anime : [];
+        renderView();
+      } catch {
+        empty.style.display = "block";
+        empty.textContent = "Catalog load nahi ho paya. VPN ya Refresh try karo.";
+      }
+    }
+    document.getElementById("contentArea").addEventListener("click", (e) => {
+      const saveBtn = e.target.closest("[data-save]");
+      if (saveBtn) { toggleSaved(saveBtn.dataset.save); return; }
+      const expBtn = e.target.closest("[data-expand]");
+      if (expBtn) { expandedSection = expBtn.dataset.expand; renderView(); return; }
+      const openLink = e.target.closest("[data-open]");
+      if (openLink) {
+        const found = allAnime.find((i) => String(i.id) === String(openLink.dataset.open));
+        if (found) saveResume(found);
+      }
+    });
+    document.querySelectorAll(".nav-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentTab = btn.dataset.tab;
+        expandedSection = null;
+        document.querySelectorAll(".nav-btn").forEach((b) => b.classList.toggle("active", b === btn));
+        renderView();
+      });
+    });
+    document.getElementById("searchInput").addEventListener("input", renderView);
+    document.getElementById("refreshBtn").addEventListener("click", () => loadCatalog(true));
+    loadCatalog(false);
+  </script>
+</body>
+</html>
 
