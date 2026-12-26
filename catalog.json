@@ -1,1 +1,32 @@
+{
+  "notice": {
+    "title": "⚠️ ज़रूरी सूचना: कोई प्रॉब्लम आए तो VPN ऑन कर लो!",
+    "badge": "VPN ON",
+    "highlight": true
+  },
+  "anime": [
+    {
+      "id": "naruto_shippuden_s19",
+      "title": "Naruto Shippuden S19",
+      "badge": "Hindi",
+      "rating": "8.8",
+      "year": "2026",
+      "episodes": "500 EP",
+      "poster": "https://upload.wikimedia.org/wikipedia/en/9/94/Naruto_Shippuden_logo.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://t.me/+sEcJ6_iEHXFjMzNl"
+    },
+    {
+      "id": "black_clover_s2",
+      "title": "Black Clover S2",
+      "badge": "Hindi",
+      "rating": "8.3",
+      "year": "2026",
+      "episodes": "TBD",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/black_clover_s2.png",
+      "button_text": "Open Channel",
+      "telegram_url": "https://t.me/+vXPEOkXdOvg4ODY1"
+    }
+  ]
+}
 
