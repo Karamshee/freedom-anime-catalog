@@ -1,20 +1,20 @@
 {
-  "tutorial": {
-    "title": "Code Kaise Dalein? (60s Guide)",
-    "video_id": "dQw4w9WgXcQ",
-    "url": "https://youtu.be/dQw4w9WgXcQ"
+  "notice": {
+    "title": "⚠️ ज़रूरी सूचना: कोई प्रॉब्लम आए तो VPN ऑन कर लो!",
+    "badge": "VPN ON",
+    "highlight": true
   },
   "anime": [
     {
-      "id": "naruto_shippuden",
-      "title": "Naruto Shippuden",
+      "id": "naruto_shippuden_s19",
+      "title": "Naruto Shippuden S19",
       "badge": "Hindi",
       "rating": "8.8",
       "year": "2026",
       "episodes": "500 EP",
       "poster": "https://upload.wikimedia.org/wikipedia/en/9/94/Naruto_Shippuden_logo.jpg",
-      "code_url": "https://freedomanime263.blogspot.com/",
-      "bot_url": "https://t.me/FreedomAnimeBot?start=naruto_shippuden"
+      "button_text": "Open Channel",
+      "telegram_url": "https://t.me/+sEcJ6_iEHXFjMzNl"
     },
     {
       "id": "black_clover_s2",
@@ -23,10 +23,9 @@
       "rating": "8.3",
       "year": "2026",
       "episodes": "TBD",
-      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/black_clover_s2.png", 
-      "code_url": "https://freedomanime263.blogspot.com/2026/12/black-clover-s2-update.html",
-      "bot_url": "https://telegram.me/FreedomAnimeAccess_bot?start=black_clover_s2"
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/black_clover_s2.png",
+      "button_text": "Open Channel",
+      "telegram_url": "https://t.me/+vXPEOkXdOvg4ODY1"
     }
   ]
 }
-
