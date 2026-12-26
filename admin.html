@@ -1,1 +1,235 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freedom Anime Admin</title>
+  <style>
+    :root {
+      --bg: #0b0b0e; --surface: #15151a; --surface-2: #1f1f27;
+      --text: #f5f5f7; --muted: #a1a1aa; --accent: #f59e0b; --border: #27272f;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); padding: 14px; }
+    .wrap { max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px; }
+    h1, h2 { margin: 0 0 10px; font-size: 18px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .full { grid-column: 1 / -1; }
+    label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+    input, select {
+      width: 100%; padding: 10px 12px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-size: 14px;
+    }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    button {
+      border: 1px solid var(--border); border-radius: 10px; padding: 9px 13px;
+      font-weight: 700; font-size: 13px; cursor: pointer; background: var(--surface-2); color: var(--text);
+    }
+    .primary { background: var(--accent); color: #111; border-color: var(--accent); }
+    .danger { background: #3b1216; color: #fecaca; border-color: #7f1d1d; }
+    .item {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 10px; border: 1px solid var(--border); border-radius: 12px; margin-bottom: 8px; background: var(--surface-2);
+    }
+    .meta { font-size: 12px; color: var(--muted); }
+    .status { font-size: 13px; color: #fde68a; min-height: 20px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Freedom Anime Admin</h1>
+      <div class="grid">
+        <div class="full">
+          <label>GitHub Token (Contents: Read & Write, save nahi hota)</label>
+          <input id="tokenInput" type="password" placeholder="github_pat_..." autocomplete="off" />
+        </div>
+        <div>
+          <label>Notice Badge</label>
+          <input id="noticeBadge" placeholder="VPN ON" />
+        </div>
+        <div>
+          <label>Notice Text</label>
+          <input id="noticeText" placeholder="ज़रूरी सूचना..." />
+        </div>
+      </div>
+      <div class="row">
+        <button id="loadBtn" type="button">Load Catalog</button>
+        <button class="primary" id="publishBtn" type="button">Save to GitHub</button>
+      </div>
+      <div class="status" id="statusText"></div>
+    </div>
+
+    <div class="card">
+      <h2 id="formHeading">Add / Edit Anime</h2>
+      <div class="grid">
+        <div><label>ID (unique)</label><input id="fId" placeholder="naruto_shippuden_s19" /></div>
+        <div><label>Title</label><input id="fTitle" placeholder="Naruto Shippuden S19" /></div>
+        <div>
+          <label>Section</label>
+          <select id="fSection">
+            <option value="new_release">new_release</option>
+            <option value="popular">popular</option>
+            <option value="movies">movies</option>
+          </select>
+        </div>
+        <div>
+          <label>Type</label>
+          <select id="fType">
+            <option value="series">series</option>
+            <option value="movie">movie</option>
+          </select>
+        </div>
+        <div><label>Badge</label><input id="fBadge" placeholder="Hindi / Dual / NEW" /></div>
+        <div><label>Rating</label><input id="fRating" placeholder="8.8" /></div>
+        <div><label>Year</label><input id="fYear" placeholder="2026" /></div>
+        <div><label>Episodes</label><input id="fEpisodes" placeholder="500 EP" /></div>
+        <div class="full"><label>Poster URL</label><input id="fPoster" placeholder="https://raw.githubusercontent.com/..." /></div>
+        <div><label>Button Text</label><input id="fBtn" placeholder="Open Channel" /></div>
+        <div><label>Telegram URL (telegram.me)</label><input id="fUrl" placeholder="https://telegram.me/..." /></div>
+      </div>
+      <div class="row">
+        <button class="primary" id="saveItemBtn" type="button">Save to List</button>
+        <button id="clearFormBtn" type="button">Clear</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Anime List</h2>
+      <div id="listArea"></div>
+    </div>
+  </div>
+
+  <script>
+    const OWNER = "Karamshee";
+    const REPO = "freedom-anime-catalog";
+    const PATH = "catalog.json";
+    const API = `https://api.github.com/repos/${OWNER}/${REPO}/contents/${PATH}`;
+
+    let catalog = { notice: {}, resume: null, anime: [] };
+    let fileSha = null;
+    let editIndex = -1;
+
+    const setStatus = (msg) => { document.getElementById("statusText").textContent = msg; };
+
+    async function loadCatalog() {
+      setStatus("Loading catalog.json...");
+      const res = await fetch(`${API}?ref=main`, { cache: "no-store" });
+      if (!res.ok) { setStatus("Load fail: token ya repo check karo."); return; }
+      const json = await res.json();
+      fileSha = json.sha;
+      const decoded = decodeURIComponent(escape(atob(json.content.replace(/\n/g, ""))));
+      catalog = JSON.parse(decoded);
+      catalog.anime = Array.isArray(catalog.anime) ? catalog.anime : [];
+      document.getElementById("noticeBadge").value = catalog.notice?.badge || "";
+      document.getElementById("noticeText").value = catalog.notice?.title || "";
+      renderList();
+      setStatus(`Loaded ${catalog.anime.length} items.`);
+    }
+
+    function fillForm(item = {}) {
+      document.getElementById("fId").value = item.id || "";
+      document.getElementById("fTitle").value = item.title || "";
+      document.getElementById("fSection").value = item.section || "new_release";
+      document.getElementById("fType").value = item.type || "series";
+      document.getElementById("fBadge").value = item.badge || "Hindi";
+      document.getElementById("fRating").value = item.rating || "";
+      document.getElementById("fYear").value = item.year || "";
+      document.getElementById("fEpisodes").value = item.episodes || "";
+      document.getElementById("fPoster").value = item.poster || "";
+      document.getElementById("fBtn").value = item.button_text || "Open Channel";
+      document.getElementById("fUrl").value = item.telegram_url || "";
+    }
+
+    function renderList() {
+      const area = document.getElementById("listArea");
+      if (!catalog.anime.length) { area.innerHTML = "<div class='meta'>Koi item nahi hai.</div>"; return; }
+      area.innerHTML = catalog.anime.map((it, idx) => `
+        <div class="item">
+          <div>
+            <div><strong>${it.title || "Untitled"}</strong> <span class="meta">[${it.section || "new_release"} • ${it.badge || ""}]</span></div>
+            <div class="meta">${it.type || "series"} • ${it.episodes || ""}</div>
+          </div>
+          <div class="row" style="margin:0;">
+            <button onclick="moveItem(${idx}, -1)">↑</button>
+            <button onclick="moveItem(${idx}, 1)">↓</button>
+            <button onclick="startEdit(${idx})">Edit</button>
+            <button class="danger" onclick="delItem(${idx})">Del</button>
+          </div>
+        </div>`).join("");
+    }
+
+    window.moveItem = (idx, d) => {
+      const t = idx + d;
+      if (t < 0 || t >= catalog.anime.length) return;
+      [catalog.anime[idx], catalog.anime[t]] = [catalog.anime[t], catalog.anime[idx]];
+      renderList();
+    };
+    window.startEdit = (idx) => {
+      editIndex = idx;
+      document.getElementById("formHeading").textContent = `Edit #${idx + 1}`;
+      fillForm(catalog.anime[idx]);
+    };
+    window.delItem = (idx) => {
+      catalog.anime.splice(idx, 1);
+      renderList();
+    };
+
+    document.getElementById("saveItemBtn").addEventListener("click", () => {
+      const title = document.getElementById("fTitle").value.trim();
+      if (!title) { setStatus("Title zaroori hai."); return; }
+      const item = {
+        id: document.getElementById("fId").value.trim() || title.toLowerCase().replace(/[^a-z0-9]+/g, "_"),
+        title,
+        section: document.getElementById("fSection").value,
+        type: document.getElementById("fType").value,
+        badge: document.getElementById("fBadge").value.trim(),
+        rating: document.getElementById("fRating").value.trim(),
+        year: document.getElementById("fYear").value.trim(),
+        episodes: document.getElementById("fEpisodes").value.trim(),
+        poster: document.getElementById("fPoster").value.trim(),
+        button_text: document.getElementById("fBtn").value.trim() || "Open Channel",
+        telegram_url: document.getElementById("fUrl").value.trim()
+      };
+      if (editIndex >= 0) catalog.anime[editIndex] = item; else catalog.anime.push(item);
+      editIndex = -1;
+      document.getElementById("formHeading").textContent = "Add / Edit Anime";
+      fillForm();
+      renderList();
+      setStatus("List update ho gayi. Ab 'Save to GitHub' dabao.");
+    });
+
+    document.getElementById("clearFormBtn").addEventListener("click", () => {
+      editIndex = -1;
+      document.getElementById("formHeading").textContent = "Add / Edit Anime";
+      fillForm();
+    });
+
+    document.getElementById("publishBtn").addEventListener("click", async () => {
+      const token = document.getElementById("tokenInput").value.trim();
+      if (!token) { setStatus("Pehle GitHub Token daalo."); return; }
+      catalog.notice = {
+        title: document.getElementById("noticeText").value.trim(),
+        badge: document.getElementById("noticeBadge").value.trim() || "VPN ON",
+        highlight: true
+      };
+      const content = btoa(unescape(encodeURIComponent(JSON.stringify(catalog, null, 2))));
+      setStatus("Saving to GitHub...");
+      const res = await fetch(API, {
+        method: "PUT",
+        headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+        body: JSON.stringify({ message: "Update catalog via admin panel", content, sha: fileSha, branch: "main" })
+      });
+      if (!res.ok) { setStatus(`Save fail (${res.status}). Token permission check karo.`); return; }
+      const out = await res.json();
+      fileSha = out.content.sha;
+      setStatus("Saved! 30-60 sec mein app mein update dikhega.");
+    });
+
+    document.getElementById("loadBtn").addEventListener("click", loadCatalog);
+    loadCatalog();
+  </script>
+</body>
+</html>
 
