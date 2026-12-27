@@ -249,6 +249,24 @@
       banner.style.display = "flex";
     }
     function renderResume() {
+          function renderTutorial(tutorial) {
+      const card = document.getElementById("tutorialCard");
+      const thumb = document.getElementById("tutorialThumb");
+      const titleEl = document.getElementById("tutorialTitle");
+      if (!card || !tutorial || !tutorial.url || !String(tutorial.url).trim()) {
+        if (card) card.style.display = "none";
+        return;
+      }
+      card.href = String(tutorial.url).trim();
+      titleEl.textContent = tutorial.title || "How to Watch";
+      if (tutorial.thumbnail) {
+        thumb.src = tutorial.thumbnail;
+        thumb.style.display = "block";
+      } else {
+        thumb.style.display = "none";
+      }
+      card.style.display = "flex";
+    }
       const card = document.getElementById("resumeCard");
       let saved = null;
       try { saved = JSON.parse(localStorage.getItem(RESUME_KEY) || "null"); } catch {}
