@@ -10,6 +10,11 @@
     "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/naruto_shippuden_s19.png",
     "telegram_url": "https://telegram.me/+sEcJ6_iEHXFjMzN1"
   },
+    "tutorial": {
+    "title": "How to Watch",
+    "thumbnail": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/how_to_watch_hindi.jpg",
+    "url": "https://youtube.com/..."
+  },
   "anime": [
     {
       "id": "naruto_shippuden_s19",
