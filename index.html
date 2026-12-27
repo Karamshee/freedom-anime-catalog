@@ -284,6 +284,12 @@
       const empty = document.getElementById("emptyState");
       const savedSet = new Set(getSavedIds());
       renderResume();
+            if (currentTab !== "home" || q) {
+        const tCard = document.getElementById("tutorialCard");
+        if (tCard) tCard.style.display = "none";
+      } else {
+        renderTutorial(tutorialData);
+            }
 
       let list = allAnime.filter((item) => {
         if (currentTab === "series" && item.type !== "series") return false;
