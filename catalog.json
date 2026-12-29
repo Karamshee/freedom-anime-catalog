@@ -67,6 +67,19 @@
       "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/watari_kun_is_about_to_collapse.jpg",
       "button_text": "Open Channel",
       "telegram_url": "https://telegram.me/+kpOf3if9AzUwNzll"
+    },
+    {
+      "id": "true_beauty_s1",
+      "title": "True Beauty S1",
+      "section": "romance",
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8.3",
+      "year": "2026",
+      "episodes": "13/13",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/true_beauty.jpg",
+      "button_text": "Open Chennal",
+      "telegram_url": "https://telegram.me/+SpAQDdyiYMw2NzU1"
     }
   ]
 }
