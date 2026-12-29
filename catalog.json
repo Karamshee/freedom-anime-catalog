@@ -119,6 +119,19 @@
       "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/horimiya_s1.jpg",
       "button_text": "Open Chennal",
       "telegram_url": "https://telegram.me/+VJXJKbZZb09jN2I1"
+    },
+    {
+      "id": "horimiya_s2",
+      "title": "Horimiya S2",
+      "section": "romance",
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8.7",
+      "year": "2023",
+      "episodes": "13/13",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/horimiya_s2.jpg",
+      "button_text": "Open Chennal",
+      "telegram_url": "https://telegram.me/+gRP1yDYdk95iNDk1"
     }
   ]
 }
