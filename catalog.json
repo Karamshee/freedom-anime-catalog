@@ -80,6 +80,19 @@
       "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/true_beauty.jpg",
       "button_text": "Open Chennal",
       "telegram_url": "https://telegram.me/+SpAQDdyiYMw2NzU1"
+    },
+    {
+      "id": "konosuba_explosion_s1",
+      "title": "KonoSuba: An Explosion on This Wonderful World!",
+      "section": "adventure",
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8.1",
+      "year": "2023",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/konosuba_explosion.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+7kMD0yq4N7o2OTc1"
     }
   ]
 }
