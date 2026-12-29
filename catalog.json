@@ -106,6 +106,19 @@
       "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/wistoria_wand_and_sword_s1.jpg",
       "button_text": "Open Channel",
       "telegram_url": "https://telegram.me/+uh9mt7rMgic4YmU1"
+    },
+    {
+      "id": "horimiya_s1",
+      "title": "Horimiya S1",
+      "section": "romance",
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8.2",
+      "year": "2021",
+      "episodes": "13/13",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/horimiya_s1.jpg",
+      "button_text": "Open Chennal",
+      "telegram_url": "https://telegram.me/+VJXJKbZZb09jN2I1"
     }
   ]
 }
