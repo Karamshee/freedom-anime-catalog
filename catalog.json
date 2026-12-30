@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "blue_box_s2",
+      "title": "Blue Box S2",
+      "section": "romance",
+      "sections": [
+        "romance",
+        "highschool"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8",
+      "year": "2026",
+      "episodes": "Ongoing",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/blue_box_s2.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+6CI2G0-RIF1mZjVl"
+    },
+    {
       "id": "blue_box_s1",
       "title": "Blue Box S1",
       "section": "romance",
