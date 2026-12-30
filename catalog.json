@@ -17,6 +17,22 @@
   },
   "anime": [
     {
+      "id": "the_exiled_heavy_knight_s1",
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "section": "action",
+      "sections": [
+        "action"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.2",
+      "year": "2026",
+      "episodes": "Continue",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/the_exiled_heavy_knight_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+i1gaFOChk_tiM2Fl"
+    },
+    {
       "id": "black_torch_s1",
       "title": "Black Torch",
       "section": "action",
