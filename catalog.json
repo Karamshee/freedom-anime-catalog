@@ -17,6 +17,22 @@
   },
   "anime": [
     {
+      "id": "a_gatherers_adventure_in_isekai_s1",
+      "title": "A Gatherer's Adventure in Isekai",
+      "section": "adventure",
+      "sections": [
+        "adventure"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "6.8",
+      "year": "2025",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/a_gatherers_adventure_in_isekai_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+ITUP4OGSGZs1MThl"
+    },
+    {
       "id": "a_couple_of_cuckoos_s1",
       "title": "A Couple of Cuckoos S1",
       "section": "romance",
