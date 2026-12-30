@@ -182,6 +182,23 @@
       "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/hanaori_san_still_wants_to_fight_s1.jpg",
       "button_text": "Open Channel",
       "telegram_url": "https://telegram.me/+KEGBxMPEe8Q3ODk1"
+    },
+    {
+      "id": "an_archdemons_dilemma",
+      "title": "An Archdemon's Dilemma: How to Love Your Elf Bride",
+      "section": "romance",
+      "sections": [
+        "romance",
+        "other"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.4",
+      "year": "2024",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/an_archdemons_dilemma.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+IfjiG4PaxYdkZmQ1"
     }
   ]
 }
