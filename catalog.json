@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "i_became_a_legend_after_my_10_year_long_last_stand",
+      "title": "I Became a Legend After My 10 Year-Long Last Stand",
+      "section": "adventure",
+      "sections": [
+        "adventure",
+        "isekai"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7",
+      "year": "2026",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/i_became_a_legend_after_my_10_year_long_last_stand.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+kVKemdPR5BMzMDVl"
+    },
+    {
       "id": "a_gatherers_adventure_in_isekai_s1",
       "title": "A Gatherer's Adventure in Isekai",
       "section": "adventure",
