@@ -17,6 +17,22 @@
   },
   "anime": [
     {
+      "id": "black_torch_s1",
+      "title": "Black Torch",
+      "section": "action",
+      "sections": [
+        "action"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.5",
+      "year": "2026",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/black_torch_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+HfRV3K1zXvNjMDg1"
+    },
+    {
       "id": "tomb_raider_king",
       "title": "Tomb Raider: King",
       "section": "action",
