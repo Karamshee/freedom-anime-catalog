@@ -71,8 +71,9 @@
     {
       "id": "the_exiled_heavy_knight_s1",
       "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "section": "action",
+      "section": "new_release",
       "sections": [
+        "new_release",
         "action"
       ],
       "type": "series",
