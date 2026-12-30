@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "blue_box_s1",
+      "title": "Blue Box S1",
+      "section": "romance",
+      "sections": [
+        "romance",
+        "highschool"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.9",
+      "year": "2024",
+      "episodes": "25/25",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/blue_box_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+bf8zvKogOEk4MTk1"
+    },
+    {
       "id": "re_zero_s4",
       "title": "Re:ZERO -Starting Life in Another World- S4",
       "section": "popular",
