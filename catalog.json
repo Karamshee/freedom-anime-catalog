@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "solo_leveling_s1_s2",
+      "title": "Solo Leveling S1 & S2",
+      "section": "popular",
+      "sections": [
+        "popular",
+        "action"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8.6",
+      "year": "2024",
+      "episodes": "26/26",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/solo_leveling_s1_s2.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+bvMOXoo-D204N2Vl"
+    },
+    {
       "id": "naruto_shippuden_s19",
       "title": "Naruto Shippuden S19",
       "section": "new_release",
