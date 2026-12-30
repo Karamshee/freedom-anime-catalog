@@ -20,6 +20,10 @@
       "id": "naruto_shippuden_s19",
       "title": "Naruto Shippuden S19",
       "section": "new_release",
+      "sections": [
+        "new_release",
+        "popular"
+      ],
       "type": "series",
       "badge": "Hindi",
       "rating": "8.8",
