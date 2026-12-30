@@ -19,8 +19,9 @@
     {
       "id": "blue_box_s2",
       "title": "Blue Box S2",
-      "section": "romance",
+      "section": "new_release",
       "sections": [
+        "new_release",
         "romance",
         "highschool"
       ],
