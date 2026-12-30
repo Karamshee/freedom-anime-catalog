@@ -165,6 +165,23 @@
       "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/the_elusive_samurai_s1_s2.jpg",
       "button_text": "Open Channel",
       "telegram_url": "https://telegram.me/+hBxIUPHLKANiMmM1"
+    },
+    {
+      "id": "hanaori_san_still_wants_to_fight_s1",
+      "title": "Hanaori-san Still Wants to Fight in the Next Life",
+      "section": "action",
+      "sections": [
+        "action",
+        "other"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.8",
+      "year": "2026",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/hanaori_san_still_wants_to_fight_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+KEGBxMPEe8Q3ODk1"
     }
   ]
 }
