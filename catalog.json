@@ -32,7 +32,11 @@
     {
       "id": "black_clover_s2",
       "title": "Black Clover S2",
-      "section": "popular",
+      "section": "new_release",
+      "sections": [
+        "new_release",
+        "popular"
+      ],
       "type": "series",
       "badge": "Hindi",
       "rating": "8.3",
