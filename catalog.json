@@ -17,6 +17,22 @@
   },
   "anime": [
     {
+      "id": "as_a_reincarnated_aristocrat_s1",
+      "title": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World S1",
+      "section": "isekai",
+      "sections": [
+        "isekai"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.3",
+      "year": "2024",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/as_a_reincarnated_aristocrat_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+x5gYXC2mtwgxMjBl"
+    },
+    {
       "id": "i_became_a_legend_after_my_10_year_long_last_stand",
       "title": "I Became a Legend After My 10 Year-Long Last Stand",
       "section": "adventure",
