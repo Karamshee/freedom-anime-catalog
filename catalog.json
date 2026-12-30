@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "re_zero_s4",
+      "title": "Re:ZERO -Starting Life in Another World- S4",
+      "section": "popular",
+      "sections": [
+        "popular",
+        "isekai"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8.4",
+      "year": "2026",
+      "episodes": "TBD",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/re_zero_s4.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+4Rerzg1L7kM3OTE1"
+    },
+    {
       "id": "the_exiled_heavy_knight_s1",
       "title": "The Exiled Heavy Knight Knows How to Game the System",
       "section": "action",
