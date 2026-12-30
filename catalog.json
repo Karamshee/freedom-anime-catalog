@@ -17,6 +17,24 @@
   },
   "anime": [
     {
+      "id": "konosuba_s2",
+      "title": "KonoSuba: God's Blessing on This Wonderful World! S2",
+      "section": "adventure",
+      "sections": [
+        "adventure",
+        "comedy",
+        "isekai"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8.3",
+      "year": "2017",
+      "episodes": "10/10",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/konosuba_s2.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+_EGlQ-gZ4nViNzA1"
+    },
+    {
       "id": "konosuba_s1",
       "title": "KonoSuba: God's Blessing on This Wonderful World! S1",
       "section": "adventure",
