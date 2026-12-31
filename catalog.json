@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "ranma_1_2_s2",
+      "title": "Ranma 1/2 S2",
+      "section": "romance",
+      "sections": [
+        "romance",
+        "comedy"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8",
+      "year": "2025",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/ranma_1_2_s2.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+5Yuu7Zu9Z1Y4OTQ9"
+    },
+    {
       "id": "mushoku_tensei_s3",
       "title": "Mushoku Tensei: Jobless Reincarnation S3",
       "section": "adventure",
