@@ -17,6 +17,22 @@
   },
   "anime": [
     {
+      "id": "grand_blue_s2",
+      "title": "Grand Blue Dreaming S2",
+      "section": "comedy",
+      "sections": [
+        "comedy"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8.4",
+      "year": "2025",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/grand_blue_s2.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+OUUplmrQUes3ODk1"
+    },
+    {
       "id": "grand_blue_s1",
       "title": "Grand Blue Dreaming S1",
       "section": "comedy",
