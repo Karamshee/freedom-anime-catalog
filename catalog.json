@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "firefly_wedding_s1",
+      "title": "Firefly Wedding",
+      "section": "new_release",
+      "sections": [
+        "new_release",
+        "romance"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.5",
+      "year": "2026",
+      "episodes": "Ongoing",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/firefly_wedding_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+DC9X36-MjFoyN2Rl"
+    },
+    {
       "id": "grand_blue_s2",
       "title": "Grand Blue Dreaming S2 & 3",
       "section": "comedy",
