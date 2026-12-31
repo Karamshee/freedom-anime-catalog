@@ -17,22 +17,21 @@
   },
   "anime": [
     {
-      "id": "the_detective_is_already_dead_s2",
-      "title": "The Detective Is Already Dead S2",
-      "section": "new_release",
+      "id": "blue_box_s2",
+      "title": "Blue Box S2",
+      "section": "romance",
       "sections": [
-        "new_release",
-        "action",
-        "romance"
+        "romance",
+        "highschool"
       ],
       "type": "series",
       "badge": "Hindi",
-      "rating": "6.8",
+      "rating": "8.0",
       "year": "2026",
-      "episodes": "Ongoing",
-      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/the_detective_is_already_dead_s2.jpg",
+      "episodes": "TBA",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/blue_box_s2.jpg",
       "button_text": "Open Channel",
-      "telegram_url": "https://telegram.me/+jNHyDRZ-5-w2Y2Zl"
+      "telegram_url": "https://telegram.me/+6CI2G0-RIF1mZjVl"
     },
     {
       "id": "the_detective_is_already_dead_s1",
