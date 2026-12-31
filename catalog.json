@@ -17,6 +17,24 @@
   },
   "anime": [
     {
+      "id": "made_friends_with_the_second_s1",
+      "title": "I Made Friends with the Second Prettiest Girl in My Class",
+      "section": "romance",
+      "sections": [
+        "romance",
+        "highschool",
+        "comedy"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.5",
+      "year": "2026",
+      "episodes": "26/26",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/made_friends_with_the_second_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+JwPLilvUvzQ0OTI1"
+    },
+    {
       "id": "a_wild_last_boss_appeared_s2",
       "title": "A Wild Last Boss Appeared! S2 & S3",
       "section": "new_release",
