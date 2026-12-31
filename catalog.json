@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "the_iceblade_sorcerer_s2",
+      "title": "The Iceblade Sorcerer Shall Rule the World S2",
+      "section": "new_release",
+      "sections": [
+        "new_release",
+        "action"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "6.8",
+      "year": "2026",
+      "episodes": "Ongoing",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/the_iceblade_sorcerer_s2.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+4xjPXaQR-gEzNWVl"
+    },
+    {
       "id": "the_iceblade_sorcerer_s1",
       "title": "The Iceblade Sorcerer Shall Rule the World S1",
       "section": "action",
