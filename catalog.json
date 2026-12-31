@@ -17,22 +17,21 @@
   },
   "anime": [
     {
-      "id": "blue_box_s2",
-      "title": "Blue Box S2",
-      "section": "new_release",
+      "id": "mushoku_tensei_s3",
+      "title": "Mushoku Tensei: Jobless Reincarnation S3",
+      "section": "adventure",
       "sections": [
-        "new_release",
-        "romance",
-        "highschool"
+        "adventure",
+        "isekai"
       ],
       "type": "series",
       "badge": "Hindi",
-      "rating": "8",
+      "rating": "8.4",
       "year": "2026",
-      "episodes": "Ongoing",
-      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/blue_box_s2.jpg",
+      "episodes": "TBA",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/mushoku_tensei_s3.jpg",
       "button_text": "Open Channel",
-      "telegram_url": "https://telegram.me/+6CI2G0-RIF1mZjVl"
+      "telegram_url": "https://telegram.me/+FQd4dkA2eO01ODRl"
     },
     {
       "id": "blue_box_s1",
