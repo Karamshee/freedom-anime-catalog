@@ -17,6 +17,24 @@
   },
   "anime": [
     {
+      "id": "the_apothecary_diaries_s3",
+      "title": "The Apothecary Diaries S3",
+      "section": "new_release",
+      "sections": [
+        "new_release",
+        "popular",
+        "other"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8.8",
+      "year": "2026",
+      "episodes": "TBA",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/the_apothecary_diaries_s3.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+akhu6emWBBw3NzI9"
+    },
+    {
       "id": "made_friends_with_the_second_s1",
       "title": "I Made Friends with the Second Prettiest Girl in My Class",
       "section": "romance",
