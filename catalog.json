@@ -17,6 +17,22 @@
   },
   "anime": [
     {
+      "id": "the_iceblade_sorcerer_s1",
+      "title": "The Iceblade Sorcerer Shall Rule the World S1",
+      "section": "action",
+      "sections": [
+        "action"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "6.5",
+      "year": "2023",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/the_iceblade_sorcerer_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+t89vM7J6t8k0NTY1"
+    },
+    {
       "id": "devils_crest_s1",
       "title": "Devils' Crest",
       "section": "new_release",
