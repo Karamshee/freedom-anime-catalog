@@ -17,21 +17,22 @@
   },
   "anime": [
     {
-      "id": "psyren_s1",
-      "title": "SPYREN",
+      "id": "a_wild_last_boss_appeared_s2",
+      "title": "A Wild Last Boss Appeared! S2 & S3",
       "section": "new_release",
       "sections": [
         "new_release",
-        "action"
+        "action",
+        "isekai"
       ],
       "type": "series",
       "badge": "Hindi",
       "rating": "7.5",
       "year": "2026",
       "episodes": "TBA",
-      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/psyren_s1.jpg",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/a_wild_last_boss_appeared_s2.jpg",
       "button_text": "Open Channel",
-      "telegram_url": "https://telegram.me/+_kkr0rYx2CQ3OWJl"
+      "telegram_url": "https://telegram.me/+8Ed7RXxMslU3N2I9"
     },
     {
       "id": "firefly_wedding_s1",
