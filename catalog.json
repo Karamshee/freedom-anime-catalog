@@ -17,6 +17,24 @@
   },
   "anime": [
     {
+      "id": "the_laid_off_cheat_granting_mage_s1",
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "section": "new_release",
+      "sections": [
+        "new_release",
+        "adventure",
+        "isekai"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.0",
+      "year": "2026",
+      "episodes": "TBA",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/the_laid_off_cheat_granting_mage_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+24-3Mr1aAxRmODE1"
+    },
+    {
       "id": "blue_box_s2",
       "title": "Blue Box S2",
       "section": "romance",
