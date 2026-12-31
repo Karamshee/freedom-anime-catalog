@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "devils_crest_s1",
+      "title": "Devils' Crest",
+      "section": "new_release",
+      "sections": [
+        "new_release",
+        "action"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.2",
+      "year": "2026",
+      "episodes": "Ongoing",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/devils_crest_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+yG4_EQgzXVs2NTk1"
+    },
+    {
       "id": "the_laid_off_cheat_granting_mage_s1",
       "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
       "section": "new_release",
