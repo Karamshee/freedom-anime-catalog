@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "psyren_s1",
+      "title": "SPYREN",
+      "section": "new_release",
+      "sections": [
+        "new_release",
+        "action"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.5",
+      "year": "2026",
+      "episodes": "TBA",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/psyren_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+_kkr0rYx2CQ3OWJl"
+    },
+    {
       "id": "firefly_wedding_s1",
       "title": "Firefly Wedding",
       "section": "new_release",
