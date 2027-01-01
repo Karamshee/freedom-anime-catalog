@@ -17,20 +17,20 @@
   },
   "anime": [
     {
-      "id": "black_clover_sword_of_the_wizard_king",
-      "title": "Black Clover: Sword of the Wizard King",
-      "section": "movies",
+      "id": "untitled_anime_s1",
+      "title": "Fool Night",
+      "section": "other",
       "sections": [
-        "movies"
+        "other"
       ],
-      "type": "movie",
+      "type": "series",
       "badge": "Hindi",
-      "rating": "7.7",
-      "year": "2023",
-      "episodes": "TBA",
-      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/black_clover_sword_of_the_wizard_king.jpg",
+      "rating": "7.0",
+      "year": "2026",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/untitled_anime_s1.jpg",
       "button_text": "Open Channel",
-      "telegram_url": "https://telegram.me/+dS3l1BGKEP00NzJl"
+      "telegram_url": "https://telegram.me/+13DFzqeQiI5jMTM1"
     },
     {
       "id": "the_apothecary_diaries_s3",
