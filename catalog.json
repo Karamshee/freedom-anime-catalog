@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "black_clover_s2",
+      "title": "Black Clover S2",
+      "section": "new_release",
+      "sections": [
+        "new_release",
+        "popular"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8.3",
+      "year": "2026",
+      "episodes": "TBD",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/black_clover_s2.png",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+vXPEOkXdOvg4ODY1"
+    },
+    {
       "id": "black_clover_s1",
       "title": "Black Clover S1",
       "section": "popular",
