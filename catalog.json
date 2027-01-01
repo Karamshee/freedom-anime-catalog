@@ -17,6 +17,22 @@
   },
   "anime": [
     {
+      "id": "bass_x_machina_s1",
+      "title": "Bass X Machina",
+      "section": "action",
+      "sections": [
+        "action"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.6",
+      "year": "2026",
+      "episodes": "6/6",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/bass_x_machina_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+ANl_kKorsftjY2Y9"
+    },
+    {
       "id": "even_though_im_a_super_timid_noble_girl_s1",
       "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
       "section": "romance",
