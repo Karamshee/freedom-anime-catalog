@@ -17,6 +17,22 @@
   },
   "anime": [
     {
+      "id": "tensura_tears_of_the_azure_sea",
+      "title": "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea",
+      "section": "movies",
+      "sections": [
+        "movies"
+      ],
+      "type": "movie",
+      "badge": "Hindi",
+      "rating": "7.2",
+      "year": "2026",
+      "episodes": "TBA",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/tensura_tears_of_the_azure_sea.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "http://www.youtube.com/watch?v=erRM2JfV7fc"
+    },
+    {
       "id": "the_vermilion_mask_s1",
       "title": "The Vermilion Mask",
       "section": "new_release",
