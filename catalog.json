@@ -747,21 +747,20 @@
       "telegram_url": "https://telegram.me/+MkOBluH-eCYyODk1"
     },
     {
-      "id": "solo_leveling_s1_s2",
-      "title": "Solo Leveling S1 & S2",
-      "section": "popular",
+      "id": "naruto_shippuden_s19",
+      "title": "Naruto Shippuden S19",
+      "section": "other",
       "sections": [
-        "popular",
-        "action"
+        "other"
       ],
       "type": "series",
       "badge": "Hindi",
-      "rating": "8.6",
-      "year": "2024",
-      "episodes": "26/26",
-      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/solo_leveling_s1_s2.jpg",
+      "rating": "8.8",
+      "year": "2026",
+      "episodes": "Continue",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/naruto_shippuden_s19.png",
       "button_text": "Open Channel",
-      "telegram_url": "https://telegram.me/+bvMOXoo-D204N2Vl"
+      "telegram_url": "https://telegram.me/+sEcJ6_iEHXFjMzNl"
     },
     {
       "id": "naruto_shippuden_s19",
