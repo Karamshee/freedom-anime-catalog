@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "even_though_im_a_super_timid_noble_girl_s1",
+      "title": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+      "section": "romance",
+      "sections": [
+        "romance",
+        "comedy"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.5",
+      "year": "2026",
+      "episodes": "TBA",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/even_though_im_a_super_timid_noble_girl_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+9r11NUKWf7QwODI1"
+    },
+    {
       "id": "oshi_no_ko_s1",
       "title": "Oshi No Ko S1,2,3",
       "section": "popular",
