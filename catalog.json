@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "black_clover_s1",
+      "title": "Black Clover S1",
+      "section": "popular",
+      "sections": [
+        "popular",
+        "action"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "8.1",
+      "year": "2017",
+      "episodes": "52",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/black_clover_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+AfQT3x9MU-M1YjVl"
+    },
+    {
       "id": "rich_girl_caretaker_s1",
       "title": "Rich Girl Caretaker",
       "section": "romance",
