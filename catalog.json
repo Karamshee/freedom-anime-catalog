@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "the_seven_knights_of_the_marronnier_kingdom_s1",
+      "title": "The Seven Knights of the Marronnier Kingdom",
+      "section": "action",
+      "sections": [
+        "action",
+        "comedy"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.2",
+      "year": "2026",
+      "episodes": "TBA",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/the_seven_knights_of_the_marronnier_kingdom_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+-DbZsEku_oY0Y2M1"
+    },
+    {
       "id": "black_clover_sword_of_the_wizard_king",
       "title": "Black Clover: Sword of the Wizard King",
       "section": "movies",
