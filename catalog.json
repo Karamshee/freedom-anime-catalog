@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "the_vermilion_mask_s1",
+      "title": "The Vermilion Mask",
+      "section": "new_release",
+      "sections": [
+        "new_release",
+        "action"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "TBA",
+      "year": "2026",
+      "episodes": "Ongoing",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/the_vermilion_mask_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+U3fqZo7Wo-ZmZGU1"
+    },
+    {
       "id": "the_ramparts_of_ice_s2",
       "title": "The Ramparts of Ice S2",
       "section": "romance",
