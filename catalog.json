@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "the_ramparts_of_ice_s2",
+      "title": "The Ramparts of Ice S2",
+      "section": "romance",
+      "sections": [
+        "romance",
+        "highschool"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "TBA",
+      "year": "2026",
+      "episodes": "TBA",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/the_ramparts_of_ice_s2.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+uCuwGtQ4KuJjODZl"
+    },
+    {
       "id": "hells_paradise_s1",
       "title": "Hell's Paradise S1",
       "section": "action",
