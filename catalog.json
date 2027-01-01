@@ -766,10 +766,9 @@
     {
       "id": "black_clover_s2",
       "title": "Black Clover S2",
-      "section": "new_release",
+      "section": "other",
       "sections": [
-        "new_release",
-        "popular"
+        "other"
       ],
       "type": "series",
       "badge": "Hindi",
