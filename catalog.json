@@ -17,6 +17,24 @@
   },
   "anime": [
     {
+      "id": "rich_girl_caretaker_s1",
+      "title": "Rich Girl Caretaker",
+      "section": "romance",
+      "sections": [
+        "romance",
+        "highschool",
+        "comedy"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "TBA",
+      "year": "TBA",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/rich_girl_caretaker_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+UVkHq44QISEzMGU1"
+    },
+    {
       "id": "rent_a_girlfriend_s1",
       "title": "Rent A Girlfriend S1",
       "section": "romance",
