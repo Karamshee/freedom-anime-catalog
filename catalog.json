@@ -17,6 +17,23 @@
   },
   "anime": [
     {
+      "id": "rent_a_girlfriend_s1",
+      "title": "Rent A Girlfriend S1",
+      "section": "romance",
+      "sections": [
+        "romance",
+        "comedy"
+      ],
+      "type": "series",
+      "badge": "Hindi",
+      "rating": "7.0",
+      "year": "2020",
+      "episodes": "12/12",
+      "poster": "https://raw.githubusercontent.com/Karamshee/freedom-anime-catalog/main/posters/rent_a_girlfriend_s1.jpg",
+      "button_text": "Open Channel",
+      "telegram_url": "https://telegram.me/+BBOOPx_pgN0wZDA9"
+    },
+    {
       "id": "overgeared_s1",
       "title": "Overgeared",
       "section": "action",
